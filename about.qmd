@@ -14,4 +14,4 @@ about:
     href: resume.pdf
 ---
 
-I'm currently a data scientist in Washington DC and working on a project applying bootstrap techniques to causal inference.
+I'm currently a machine learning engineer in New York City, and I'm working on a project applying bootstrap techniques to causal inference.
